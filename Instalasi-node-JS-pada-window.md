@@ -4,4 +4,4 @@
 
 - langkah-langkah : Untuk instalasi di Windows,\ cukup mengunduh installer yang telah disediakan untuk Windows. Buka halaman download Node.js dan klik tautan unduhan untuk Windows Installer. Jalankan installer dan ikuti panduannya seperti menginstal aplikasi lainnya pada Windows. 
 
-- verso node js dan npm nya : 
+- verso node js dan npm nya : https://user-images.githubusercontent.com/62319231/76930519-41f69780-6919-11ea-8eaf-18f276285984.png)
