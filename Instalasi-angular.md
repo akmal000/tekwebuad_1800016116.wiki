@@ -8,5 +8,5 @@ langkah langkah instalasi angular :
 7. maka stelah itu akan di tmpilakan pilihan bahasa yg akan di gunakan.
 8. stelah smua berhasil maka akan terdapat proses instalasi
 9. nanti akan ada folder yg berisi tools yg bisa di gunakan untuk aplikasi web
-10. setelah semua sudah di jalan kan sesuai tuntunan mari cek loacl host nya apakah berjalan atau tidak.
-
+10. setelah semua sudah di jalan kan sesuai tuntunan mari cek local host nya apakah berjalan atau tidak.
+11. ketika semua sudah berjalan maka angular nya sudah berjalan
